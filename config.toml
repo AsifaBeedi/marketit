@@ -1,0 +1,16 @@
+# Project Configuration
+[project]
+name = "whats-ai-optimize"
+version = "0.0.0"
+description = "AI optimization project"
+
+[build]
+output_dir = "dist"
+source_dir = "src"
+
+[development]
+port = 3000
+host = "localhost"
+
+[database]
+provider = "supabase"
