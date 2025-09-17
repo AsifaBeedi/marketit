@@ -6,7 +6,7 @@ import { ABTesting } from "@/components/ABTesting";
 import { Analytics } from "@/components/Analytics";
 
 const Index = () => {
-  const [activeTab, setActiveTab] = useState("dashboard");
+  const [activeTab, setActiveTab] = useState("ab-testing");
 
   const renderContent = () => {
     switch (activeTab) {
